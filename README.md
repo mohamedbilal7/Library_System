@@ -1,4 +1,4 @@
-# Python conversion (from Java)
+# Library System
 
 This folder contains a direct Python translation of the Java "library system" project found in the input zip.
 
@@ -7,7 +7,7 @@ This folder contains a direct Python translation of the Java "library system" pr
 From this folder:
 
 ```bash
-python -m library_system.main
+python3 -m library_system.main
 ```
 
 You'll see the available commands (same as the Java version). Example:
